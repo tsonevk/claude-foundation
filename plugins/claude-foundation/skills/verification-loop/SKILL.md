@@ -10,7 +10,7 @@ description: Run the smallest useful verification sequence after a change and re
 2. Run the cheapest relevant check first.
 3. Escalate only when a cheaper check is inconclusive or risk justifies deeper testing.
 4. Confirm only intended files changed.
-5. Record what was verified, skipped, or unavailable.
+5. Record what was verified, skipped, or unavailable. For substantive changes, compare the result with the original user objective and authoritative acceptance criteria, not just the implementation plan. Map material requirements to observed evidence; unresolved required checks or safety-critical assumptions prevent a ready verdict.
 6. End with a readiness verdict.
 
 ## Verification depth
